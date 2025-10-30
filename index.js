@@ -197,27 +197,4 @@ const system = {
 };
 
 
-// 1. Log Mercury's mass
-console.log(system.mercury.mass);
-
-// 2. Log Venus' eccentricity
-console.log(system.venus.eccentricity);
-
-// 3. Sum satellites of Jupiter, Saturn, Uranus, Neptune
-const totalSatellites = system.jupiter.satellites + system.saturn.satellites + system.uranus.satellites + system.neptune.satellites;
-console.log(totalSatellites);
-
-// 4. Check if Mercury's radiusp is a string and update it
-if (typeof system.mercury.radiusp === 'string') {
-  system.mercury.radiusp = system.mercury.radiuse;
-}
-
-// 5. Log Mercury's updated radiusp
-console.log(system.mercury.radiusp);
-
-// 6. Find difference in momentum between Jupiter and Pluto
-// momentum = mass * velocity
-const jupiterMomentum = system.jupiter.mass * system.jupiter.velocity;
-const plutoMomentum = system.pluto.mass * system.pluto.velocity;
-const momentumDifference = jupiterMomentum - plutoMomentum;
-console.log(momentumDifference);
+/
